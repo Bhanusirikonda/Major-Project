@@ -1,0 +1,8 @@
+torch
+torchvision
+Pillow
+flask
+Flask-Cors
+groq
+sentence-transformers
+pymongo

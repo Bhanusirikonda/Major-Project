@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monument Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏛️ Monument Classifier</h1>
+        <p class="subtitle">Upload an image to classify monuments</p>
+
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">📸</div>
+            <div class="upload-text">Drag and drop your image here</div>
+            <div class="upload-subtext">or click to select a file</div>
+        </div>
+
+        <input type="file" id="fileInput" accept="image/*">
+
+        <div class="button-group">
+            <button class="btn-upload" id="uploadBtn">Choose Image</button>
+            <button class="btn-upload" id="classifyBtn">Classify</button>
+            <button class="btn-clear" id="clearBtn">Clear</button>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <h3>Classification Result</h3>
+            <p id="resultText">Processing image...</p>
+            
+            <div class="architecture-type" id="architectureType" style="display: none;">
+                <h4>Architecture Type</h4>
+                <p id="architectureText">-</p>
+            </div>
+            
+            <div class="monument-summary" id="monumentSummary" style="display: none;">
+                <h4>Monument Summary</h4>
+                <p id="summaryText">-</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
